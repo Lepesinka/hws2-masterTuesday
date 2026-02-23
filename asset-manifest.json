@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Lepesinka/hws2-masterTuesday/static/css/main.6d87ce42.css",
+    "main.js": "/Lepesinka/hws2-masterTuesday/static/js/main.5861e300.js",
+    "static/js/787.67f55d8d.chunk.js": "/Lepesinka/hws2-masterTuesday/static/js/787.67f55d8d.chunk.js",
+    "static/media/avatar.png": "/Lepesinka/hws2-masterTuesday/static/media/avatar.d947cb9d0d13765666b6.png",
+    "index.html": "/Lepesinka/hws2-masterTuesday/index.html",
+    "main.6d87ce42.css.map": "/Lepesinka/hws2-masterTuesday/static/css/main.6d87ce42.css.map",
+    "main.5861e300.js.map": "/Lepesinka/hws2-masterTuesday/static/js/main.5861e300.js.map",
+    "787.67f55d8d.chunk.js.map": "/Lepesinka/hws2-masterTuesday/static/js/787.67f55d8d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6d87ce42.css",
+    "static/js/main.5861e300.js"
+  ]
+}
